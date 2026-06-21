@@ -1,0 +1,5 @@
+node_modules/
+dist/
+*.bin
+create-user-body.bin
+results/

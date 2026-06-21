@@ -1,0 +1,51 @@
+{
+  "name": "@layra/rpc",
+  "version": "0.1.0",
+  "description": "Layra RPC — Declarative DTOs with zero-allocation binary protocol for Node.js",
+  "license": "Apache-2.0",
+  "author": "Artem Tantsura <dualitysol@gmail.com>",
+  "type": "commonjs",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "layra-compile": "dist/codegen/compile.js"
+  },
+  "exports": {
+    ".": "./dist/index.js",
+    "./codegen": "./dist/codegen/generate.js",
+    "./runtime": "./dist/runtime/dto-pool.js",
+    "./server": "./dist/server/index.js",
+    "./protocol": "./dist/protocol/index.js"
+  },
+  "files": [
+    "dist/**/*.js",
+    "dist/**/*.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "test": "node -e \"console.log('@layra/rpc OK')\""
+  },
+  "keywords": [
+    "rpc", "binary", "protocol", "dto",
+    "buffer-pool", "zero-allocation",
+    "high-performance", "typescript"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dualitysol/layra-rpc.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dualitysol/layra-rpc/issues"
+  },
+  "homepage": "https://github.com/dualitysol/layra-rpc#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.5.0"
+  }
+}
